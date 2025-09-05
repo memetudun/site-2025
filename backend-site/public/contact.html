@@ -1,0 +1,9 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>İletişim (Backend) — Mehmet Udun</title><script src="https://cdn.tailwindcss.com"></script></head>
+<body class="bg-slate-900 text-slate-100"><main class="max-w-2xl mx-auto p-6"><h1 class="text-3xl font-bold mt-6">İletişim (Backend)</h1>
+<form class="mt-6 p-6 bg-slate-800 rounded-lg shadow" action="/send" method="POST">
+  <label class="block">Adınız: <input name="name" required class="mt-2 w-full px-3 py-2 rounded bg-slate-900 border border-slate-700"></label>
+  <label class="block mt-4">E-posta: <input type="email" name="email" required class="mt-2 w-full px-3 py-2 rounded bg-slate-900 border border-slate-700"></label>
+  <label class="block mt-4">Mesaj: <textarea name="message" rows="6" required class="mt-2 w-full px-3 py-2 rounded bg-slate-900 border border-slate-700"></textarea></label>
+  <div class="mt-4 flex gap-2"><button class="px-4 py-2 bg-indigo-600 rounded">Gönder</button><button type="reset" class="px-4 py-2 border border-slate-700 rounded">Temizle</button></div>
+</form></main></body></html>
